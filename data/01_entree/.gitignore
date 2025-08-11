@@ -1,0 +1,4 @@
+# ne pas suivre les fichiers qui composent le questionnaire
+*.json
+Categories/*
+Lookup Tables/*
